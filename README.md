@@ -1,5 +1,7 @@
 # ClipVault
 
+[Open the live demo](https://anassbtr.github.io/ClipVault/)
+
 A searchable text clipboard shelf with pinned snippets, one-click copying and optional local persistence.
 
 ![ClipVault preview](preview.png)
