@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ClipVault</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand"><span aria-hidden="true" class="mark">▤</span>ClipVault</div>
+        <label><input type="checkbox" id="persist" /> Remember on this device</label>
+      </header>
+      <div class="spread">
+        <h1>Clipboard shelf</h1>
+        <small id="count"></small>
+      </div>
+      <div class="grid space">
+        <section class="stack">
+          <h2>New clip</h2>
+          <textarea
+            aria-label="Text to save"
+            rows="7"
+            id="text"
+            placeholder="Paste a link, note or code snippet…"
+            maxlength="16000"
+          ></textarea>
+          <div class="spread">
+            <button id="paste">Read clipboard</button
+            ><button class="primary" id="add">Save clip +</button>
+          </div>
+          <output id="status">Session only. Save ordinary text, never passwords or keys.</output>
+        </section>
+        <div class="stack">
+          <div class="row">
+            <input
+              class="grow"
+              type="search"
+              id="search"
+              aria-label="Search"
+              placeholder="Search clips…"
+            /><button id="filter">Pinned only</button>
+          </div>
+          <div id="list" class="stack"></div>
+          <div class="spread">
+            <button id="samples">Add examples</button><button id="clear">Clear all</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
